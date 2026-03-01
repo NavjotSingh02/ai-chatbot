@@ -1,0 +1,15 @@
+# Virtual Environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+chatbot.db
+.env
+
+# Node
+node_modules/
+.next/
+
+# OS
+.DS_Store
